@@ -6,7 +6,7 @@ cask "pilothouse" do
 
   url "https://github.com/aemresrbyk/pilothouse/releases/latest/download/Pilothouse-#{arch}-mac.zip"
   name "Pilothouse"
-  desc "Tabbed terminal cockpit for Claude Code, Codex and other AI coding agents"
+  desc "Run coding agents side by side and approve them from your phone"
   homepage "https://usepilothouse.com"
 
   auto_updates true
